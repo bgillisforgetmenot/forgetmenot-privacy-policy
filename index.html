@@ -67,7 +67,7 @@
 <body>
 
 <h1>Privacy Policy for ForgetMeNot</h1>
-<p class="updated">Last updated: July 8, 2026</p>
+<p class="updated">Last updated: July 13, 2026</p>
 
 <p>ForgetMeNot ("we," "us," "our," or the "App") is a relationship-management app that helps you track important occasions for the people in your life and never miss sending a card or gift. This Privacy Policy explains what information we collect, how we use it, and the choices you have.</p>
 
@@ -88,6 +88,7 @@
 <p><strong>Information collected automatically</strong></p>
 <ul>
   <li><strong>Usage data:</strong> how you interact with the App (e.g., which features you use, screens you visit).</li>
+  <li><strong>Session recordings:</strong> recordings of your interactions with the App's screens — the sequence of taps, navigation, and on-screen content — which we use to understand how features are used and to diagnose problems. Text you enter into input fields (such as names, addresses, and payment details) is masked and not captured in these recordings.</li>
   <li><strong>Device and derivative data:</strong> device type, operating system version, IP address, and similar technical data, including crash and diagnostic logs used to identify and fix bugs.</li>
   <li><strong>Push notification tokens:</strong> if you enable notifications, we store a device token so we can send you reminders.</li>
 </ul>
@@ -128,7 +129,8 @@
   <tr><td>Address autocomplete</td><td>Google Places API</td><td>Address text you type while searching</td></tr>
   <tr><td>Placeholder/stock imagery</td><td>Unsplash</td><td>Search terms related to gift categories (no personal data)</td></tr>
   <tr><td>Push notifications</td><td>Expo/Apple Push Notification service</td><td>Device push token</td></tr>
-  <tr><td>Crash and diagnostic reporting</td><td>Firebase Crashlytics</td><td>Device information and crash logs</td></tr>
+  <tr><td>Crash and diagnostic reporting</td><td>Supabase (our own backend)</td><td>Crash logs, error stack traces, and device/diagnostic information, stored in our database to identify and fix bugs</td></tr>
+  <tr><td>Product analytics and session replay</td><td>PostHog</td><td>App usage events (features used, screens visited) and session recordings of your interactions, with typed text masked; an anonymous device identifier</td></tr>
 </table>
 
 <p>We do not share your contact list, occasion data, or personal information with these providers for their own marketing purposes — only as needed to deliver the specific feature you're using.</p>
